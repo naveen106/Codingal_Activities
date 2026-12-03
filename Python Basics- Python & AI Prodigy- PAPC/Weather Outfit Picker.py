@@ -1,5 +1,11 @@
+
 # PART 1: Ask for today's temperature
-temperature = int(input("\nEnter today's temperature in Celsius: "))
+x = input("\nEnter today's temparature in Celsius")
+temperature = int(x)
+
+if 0:
+    print("helo")
+
 
 # PART 2: Decide between a jacket and a t-shirt
 if temperature < 20:
@@ -9,7 +15,7 @@ if temperature < 20:
 else:
     outfit = "t-shirt"
     print("It is warm today.")
-    print("Wear a", outfit)
+    print("Wear a ", outfit)
 
 # PART 3: Ask whether it is raining
 is_raining = input("Is it raining today? (yes/no): ")

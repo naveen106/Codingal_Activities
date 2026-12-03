@@ -7,6 +7,7 @@ day      = input("What day is it? (Monday to Sunday): ").strip().capitalize()
 weather  = input("What is the weather? (sunny / rainy / cloudy): ").strip().lower()
 homework = input("Is your homework done? (yes / no): ").strip().lower()
 
+ 
 print()
 print(f"=== Your Plan for {day} ===")
 print("-" * 35)
@@ -38,8 +39,10 @@ if not (homework == "yes"):
 # Topic 5 -- Combining AND + OR + NOT together
 if weather == "rainy" and not (homework == "yes"):
     print("Best plan   : Stay in, finish homework, then watch your favourite show.")
-elif weather == "sunny" and homework == "yes" and not (day in ("Saturday", "Sunday")):
+    
+elif weather == "sunny" and homework == "yes" and not ( day in ("Saturday", "Sunday")):
     print("Best plan   : All set for a great school day - you are prepared!")
+    
 elif day in ("Saturday", "Sunday") and weather == "sunny":
     print("Best plan   : Perfect weekend weather - head outside and have fun!")
 else:
